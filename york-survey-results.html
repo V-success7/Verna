@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>York student survey results</title>
+<style>
+  body { margin: 0; background: #fff7ee; color: #30251f; font: 1rem/1.6 system-ui, sans-serif; }
+  main { max-width: 72rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+  h1 { font: bold clamp(2.25rem, 6vw, 3.5rem)/1.1 Georgia, serif; margin: .3em 0; }
+  h2 { font-size: 1.25rem; margin-bottom: .4rem; }
+  p { margin: 0 0 1rem; }
+  .label { color: #8a360e; font-weight: 700; }
+  .results { background: #fff; border: 1px solid #e9cdb8; border-top: .3rem solid #c34c14; border-radius: .8rem; padding: clamp(1rem, 4vw, 2rem); }
+  table { width: 100%; border-collapse: collapse; }
+  caption { text-align: left; font-weight: bold; margin-bottom: .5rem; }
+  th, td { text-align: left; padding: .65rem .5rem; border-bottom: 1px solid #e9cdb8; }
+  thead { background: #fce6d4; }
+  td { font-variant-numeric: tabular-nums; }
+  .table-wrap { overflow-x: auto; margin-bottom: 1rem; }
+  .table-wrap table { min-width: 46rem; }
+  th, td { vertical-align: top; }
+  small { font-weight: 400; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>York student survey results</h1>
+    <p>Each comparison uses a significance level of 0.05. For the work and exercise comparisons, the difference is the Yes group average minus the No group average. For the sleep benchmark comparison, it is the student average minus 7 hours.</p>
+  </header>
+  <div class="results table-wrap" role="region" aria-labelledby="significant" tabindex="0">
+    <table>
+      <caption id="significant">Statistically significant results (p &lt; 0.05)</caption>
+      <thead><tr><th scope="col">Comparison</th><th scope="col">Sample or Yes mean</th><th scope="col">Benchmark or No mean</th><th scope="col">Difference</th><th scope="col">p-value</th><th scope="col">What it means</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Sleep vs. the recommended 7 hours (n = 29)</th><td>5.95 hours</td><td>7.00 hours (benchmark)</td><td>−1.05 hours</td><td>&lt; .001</td><td>York students sleep significantly less than the recommended 7 hours because the p-value (&lt; .001) is less than the standard significance level of 0.05.</td></tr>
+        <tr><th scope="row">Mental health rating (0–10) by work status<br><small>Yes: 15 · No: 14</small></th><td>5.20</td><td>7.00</td><td>−1.80</td><td>0.020</td><td>Working students gave significantly lower mental health ratings (p = 0.020, below 0.05).</td></tr>
+        <tr><th scope="row">Sleep hours by work status<br><small>Yes: 15 · No: 14</small></th><td>5.47</td><td>6.46</td><td>−1.00</td><td>0.018</td><td>Working students reported significantly fewer hours of sleep (p = 0.018, below 0.05).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="results table-wrap" role="region" aria-labelledby="nonsignificant" tabindex="0">
+    <table>
+      <caption id="nonsignificant">Results that were not statistically significant (p ≥ 0.05)</caption>
+      <thead><tr><th scope="col">Comparison</th><th scope="col">Sample or Yes mean</th><th scope="col">Benchmark or No mean</th><th scope="col">Difference</th><th scope="col">p-value</th><th scope="col">What it means</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Financial impact (0–10) by work status<br><small>Yes: 15 · No: 14</small></th><td>6.60</td><td>5.29</td><td>+1.31</td><td>0.312</td><td>Working students reported a higher financial impact score in this sample. The difference was not statistically significant (p = 0.312, above 0.05).</td></tr>
+        <tr><th scope="row">Coursework hours by work status<br><small>Yes: 15 · No: 14</small></th><td>16.17</td><td>17.89</td><td>−1.73</td><td>0.805</td><td>Working students reported fewer coursework hours in this sample. The difference was not statistically significant (p = 0.805, above 0.05).</td></tr>
+        <tr><th scope="row">Age (years) by work status<br><small>Yes: 14 · No: 14</small></th><td>24.71</td><td>27.14</td><td>−2.43</td><td>0.540</td><td>Working students were younger on average in this sample. The difference was not statistically significant (p = 0.540, above 0.05).</td></tr>
+        <tr><th scope="row">Financial impact (0–10) by exercise 5+ days<br><small>Yes: 12 · No: 17</small></th><td>4.92</td><td>6.71</td><td>−1.79</td><td>0.172</td><td>Students who exercise 5+ days reported a lower financial impact score in this sample. The difference was not statistically significant (p = 0.172, above 0.05).</td></tr>
+        <tr><th scope="row">Coursework hours by exercise 5+ days<br><small>Yes: 12 · No: 17</small></th><td>12.33</td><td>20.29</td><td>−7.96</td><td>0.257</td><td>Students who exercise 5+ days reported fewer coursework hours in this sample. The difference was not statistically significant (p = 0.257, above 0.05).</td></tr>
+        <tr><th scope="row">Mental health rating (0–10) by exercise 5+ days<br><small>Yes: 12 · No: 17</small></th><td>6.00</td><td>6.12</td><td>−0.12</td><td>0.887</td><td>Students who exercise 5+ days gave slightly lower mental health ratings in this sample. The difference was not statistically significant (p = 0.887, above 0.05).</td></tr>
+        <tr><th scope="row">Sleep hours by exercise 5+ days<br><small>Yes: 12 · No: 17</small></th><td>6.00</td><td>5.91</td><td>+0.09</td><td>0.844</td><td>Students who exercise 5+ days reported slightly more sleep in this sample. The difference was not statistically significant (p = 0.844, above 0.05).</td></tr>
+        <tr><th scope="row">Age (years) by exercise 5+ days<br><small>Yes: 12 · No: 16</small></th><td>22.67</td><td>28.38</td><td>−5.71</td><td>0.147</td><td>Students who exercise 5+ days were younger on average in this sample. The difference was not statistically significant (p = 0.147, above 0.05).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Reported differences may vary slightly from differences calculated using the displayed, rounded means.</p>
+</main>
+</body>
+</html>
