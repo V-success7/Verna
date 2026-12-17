@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>York student survey results</title>
+<title>York student survey</title>
 <style>
   body { margin: 0; background: #fff7ee; color: #30251f; font: 1rem/1.6 system-ui, sans-serif; }
   main { max-width: 72rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
@@ -87,12 +87,22 @@ html{scroll-padding-top:86px}
   </script>
 <main>
   <header>
-    <p><a href="index.html#portfolio">← Portfolio</a> · <a href="memo.html">Campus memo</a> · <a href="york-survey-regression.html">Survey regressions</a></p><h1>York student survey results</h1>
+    <p><a href="index.html#portfolio">← Portfolio</a> · <a href="memo.html">Campus memo</a> · <a href="york-survey-regression.html">Survey regressions</a></p><h1>York student survey</h1>
+<section aria-labelledby="design" class="results">
+<h2 id="design" style="margin-top:0">Week 10 — Survey Design</h2>
+<p><strong>What is related to York students’ mental health?</strong></p>
+<p>Our class chose this topic because attending college can be physically, financially and emotionally stressful. We wanted to better understand the stress and anxiety students experience.</p>
+<p>We brainstormed together to choose clear, relevant questions. For example, asking whether students work gave us two groups to compare. Asking students to rate their mental health from 0 to 10 gave us a score we could average for each group.</p>
+<p>We created a QR code in class so students could easily open the survey on their phones. We approached students in the cafeteria, hallways and library to reach a wider mix of students.</p>
+<p><strong>Who participated?</strong> Our <b>convenience sample</b> included 29 York students who were available and willing to participate one afternoon. We may have missed students who were at work, so the results may not represent all York students.</p>
+<a href="#cleaning">Continue to Week 11 — Data cleaning and results ↓</a>
+</section>
+<p id="cleaning" class="label" style="margin-top:2rem">Week 11 — Data Cleaning and Results</p>
+<h2>How we handled unclear answers</h2><p>We kept the original responses and used a separate column for cleaned numbers. We kept the number in “5 hours” and used the midpoint of a range, so “5–7” became 6. A midpoint is an estimate. We left one age, “30 +”, blank because it gave no upper limit. That left 28 ages and all 29 responses for the work and mental health comparison.</p><p><a href="https://ph320.vercel.app/week11/">Class cleaning rules</a> · <a href="https://ph320.vercel.app/week11/results.html">Class results</a></p>
 <h2>Did students with jobs rate their mental health differently?</h2>
-<p>We used a <b>convenience sample</b> of 29 York students who were available and willing to participate one afternoon. Students at work then may have missed the survey.</p>
 <p>I used an independent-samples t-test because each student belonged to just one of two separate groups and we compared their average ratings on a 0–10 scale.</p>
 <div class="results"><p><b>Direction.</b> The 15 students who worked rated their mental health lower on average than the 14 who did not work.</p><p><b>Size.</b> Their average was 5.20 compared with 7.00, a gap of 1.80 points.</p><p><b>Belief.</b> The difference was statistically significant (p = 0.020), although this one-time survey cannot tell us whether work caused the gap.</p></div>
-<h2 id="cleaning">How we handled unclear answers</h2><p>We kept the original responses and used a separate column for cleaned numbers. We kept the number in “5 hours” and used the midpoint of a range, so “5–7” became 6. A midpoint is an estimate. We left one age, “30 +”, blank because it gave no upper limit. That left 28 ages and all 29 responses for the work and mental health comparison.</p><p><a href="https://ph320.vercel.app/week11/">Class cleaning rules</a> · <a href="https://ph320.vercel.app/week11/results.html">Class results</a></p><h2>Additional comparisons</h2>
+<h2>Additional comparisons</h2>
     <p>Each comparison uses a significance level of 0.05. For the work and exercise comparisons, the difference is the Yes group average minus the No group average. For the sleep benchmark comparison, it is the student average minus 7 hours.</p>
   </header>
   <div class="results table-wrap" role="region" aria-labelledby="significant" tabindex="0">
