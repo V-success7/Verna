@@ -81,14 +81,76 @@
       line-height: 1.6;
     }
   </style>
-</head>
-<body>
+<style>
+html{scroll-padding-top:86px}
+#phnav{display:block;position:sticky;top:0;z-index:1000;width:100%;max-width:none;margin:0;padding:16px 0;background:#fdfbf7;border-bottom:1px solid #eadbcd;font:16px/1.45 system-ui,sans-serif}
+#phnav *{box-sizing:border-box}
+#phnav .nav-container{position:relative;display:flex;justify-content:space-between;align-items:center;margin:auto;width:90%;max-width:1100px;padding:0}
+#phnav a{color:#654332;text-decoration:none}
+#phnav .nav-brand{display:flex;align-items:center;gap:12px;font-size:1.05rem;font-weight:700}
+#phnav .brand-mark{display:grid;place-items:center;background:#ff8c24;border-radius:50%;width:42px;height:42px}
+#phnav button{display:flex;flex-direction:column;gap:5px;background:transparent;border:1px solid #d8c3b1;border-radius:12px;padding:12px;cursor:pointer}
+#phnav button span{width:25px;height:3px;background:#654332}
+#phnav ul{display:none;position:absolute;top:calc(100% + 12px);right:0;width:min(90vw,380px);max-height:72vh;overflow:auto;background:#fdfbf7;border:1px solid #eadbcd;box-shadow:0 8px 24px #432e2422;border-radius:12px;list-style:none;margin:0;padding:8px}
+#phnav ul.active{display:block}
+#phnav li{padding:0;margin:0;border-bottom:1px solid #eadbcd}
+#phnav li a{display:block;padding:10px 12px;font-size:.95rem}
+#phnav li a:hover,#phnav li a:focus{background:#fff0db}
+@media print{#phnav{display:none}}
+</style></head>
+<body><nav id="phnav" aria-label="Portfolio">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand"><span class="brand-mark">VR</span> Verna Roberts</a>
+      <ul class="nav-menu" id="navMenu">
+        <!-- Copy a list item here to add a new page. -->
+<li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About Me</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#portfolio">Portfolio</a></li>
+        <li><a href="index.html#homepage">Week 3 — Portfolio Homepage</a></li>
+<li><a href="cross-sectional.html">Week 4 — Cross-Sectional Study</a></li>
+<li><a href="https://github.com/V-success7/Verna">Week 5 — GitHub and Website Publishing</a></li>
+        <li><a href="regression.html#output">Week 6 — Reading a Regression Table</a></li>
+<li><a href="regression.html">Week 7 — Writing Up a Regression</a></li>
+<li><a href="ttest.html">Week 8 — Handwriting T-Tests</a></li>
+<li><a href="ttest.html#which-test">Week 9 — Choosing the Right T-Test</a></li>
+<li><a href="survey.html">Week 10 — York Student Survey Design</a></li>
+<li><a href="survey.html#cleaning">Week 11 — York Student Survey Results</a></li>
+<li><a href="york-survey-regression.html">Week 11 — Survey Regression</a></li>
+<li><a href="memo.html">Week 12 — Sharing Our Findings</a></li>
+<li><a href="index.html#course-posts">Week 12 — LinkedIn Posts</a></li><li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav><script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navMenu.classList.toggle('active');
+      hamburger.setAttribute('aria-expanded', String(navMenu.classList.contains('active')));
+    });
+    const navLinks = navMenu.querySelectorAll('a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        hamburger.setAttribute('aria-expanded','false');
+      });
+    });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape' && navMenu.classList.contains('active')) { navMenu.classList.remove('active'); hamburger.classList.remove('active'); hamburger.setAttribute('aria-expanded','false'); hamburger.focus(); } });
+  </script>
   <main class="page">
     <h1>Relationship between smoking and mental distress</h1>
 
     <p>Across 168 New York City ZIP codes, there was a strong positive relationship between the percentage of adults who smoked and the percentage who reported frequent mental distress (r = +0.77).</p>
     <p>For each one-percentage-point increase in the smoking rate, the predicted percentage of adults reporting frequent mental distress was 0.4912 percentage points higher on average.</p>
     <p>The relationship was statistically significant because the p-value was below 0.001, well below the 0.05 cutoff.</p>
+    <p style="background:#fff4e8;color:#543525;border-left:4px solid #e57918;padding:.7em 1em;font-weight:600"><i>r</i> = .77, <i>b</i> = 0.49, <i>p</i> &lt; .001</p>
 
     <img id="output" style="max-width:100%;height:auto" src="table.png" alt="Regression output table">
 
