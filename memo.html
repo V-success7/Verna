@@ -5,8 +5,69 @@
 *{box-sizing:border-box}body{margin:0;background:#fffaf3;color:#382b23;font:1.125rem/1.65 Georgia,serif;border-top:6px solid #d86322}main,nav{width:min(92%,43rem);margin:auto}nav,footer,header p,table{font: 1rem/1.55 system-ui,sans-serif}nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;padding:1.5rem 0;border-bottom:1px solid #dccab8}a,h2{color:#245445}a{text-underline-offset:4px}header{margin-top:2rem}small{font:bold .85rem system-ui;letter-spacing:.12em;color:#983c0e}h1{font-size:clamp(2.2rem,6vw,3.35rem);line-height:1.08;margin:.35em 0}h2{line-height:1.2;margin:1.3em 0 .4em}p{margin:.65em 0}aside{border-left:4px solid #ce5a1a;background:#ffeddc;padding:1rem;margin:1.3rem 0}table{width:100%;border-collapse:collapse;font-size:clamp(.8rem,3vw,1rem)}td,th{text-align:right;padding:.6em .25em;border-bottom:1px solid #dccab8}th:first-child{text-align:left}thead{background:#e3efe7}caption{text-align:left;font-weight:bold;padding:.5em 0}footer{margin-bottom:2rem}
 @page{size:letter;margin:.85in}
 @media print{body{font-size:11.5pt;line-height:1.4;background:white;border:0}main{width:100%}nav,footer{display:none}header{margin:0}h1{font-size:27pt}h2{font-size:17pt}h2{break-after:avoid}p,aside,table{break-inside:avoid}table,header p{font-size:11pt}}
+</style><style>
+html{scroll-padding-top:86px}
+#phnav{display:block;position:sticky;top:0;z-index:1000;width:100%;max-width:none;margin:0;padding:16px 0;background:#fdfbf7;border-bottom:1px solid #eadbcd;font:16px/1.45 system-ui,sans-serif}
+#phnav *{box-sizing:border-box}
+#phnav .nav-container{position:relative;display:flex;justify-content:space-between;align-items:center;margin:auto;width:90%;max-width:1100px;padding:0}
+#phnav a{color:#654332;text-decoration:none}
+#phnav .nav-brand{display:flex;align-items:center;gap:12px;font-size:1.05rem;font-weight:700}
+#phnav .brand-mark{display:grid;place-items:center;background:#ff8c24;border-radius:50%;width:42px;height:42px}
+#phnav button{display:flex;flex-direction:column;gap:5px;background:transparent;border:1px solid #d8c3b1;border-radius:12px;padding:12px;cursor:pointer}
+#phnav button span{width:25px;height:3px;background:#654332}
+#phnav ul{display:none;position:absolute;top:calc(100% + 12px);right:0;width:min(90vw,380px);max-height:72vh;overflow:auto;background:#fdfbf7;border:1px solid #eadbcd;box-shadow:0 8px 24px #432e2422;border-radius:12px;list-style:none;margin:0;padding:8px}
+#phnav ul.active{display:block}
+#phnav li{padding:0;margin:0;border-bottom:1px solid #eadbcd}
+#phnav li a{display:block;padding:10px 12px;font-size:.95rem}
+#phnav li a:hover,#phnav li a:focus{background:#fff0db}
+@media print{#phnav{display:none}}
 </style></head>
-<body><nav><a href="index.html">← Verna Roberts · Portfolio</a><a href="survey.html">Survey results</a></nav>
+<body><nav id="phnav" aria-label="Portfolio">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand"><span class="brand-mark">VR</span> Verna Roberts</a>
+      <ul class="nav-menu" id="navMenu">
+        <!-- Copy a list item here to add a new page. -->
+<li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About Me</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#portfolio">Portfolio</a></li>
+        <li><a href="index.html#homepage">Week 3 — Portfolio Homepage</a></li>
+<li><a href="cross-sectional.html">Week 4 — Cross-Sectional Study</a></li>
+<li><a href="https://github.com/V-success7/Verna">Week 5 — GitHub and Website Publishing</a></li>
+        <li><a href="regression.html#output">Week 6 — Reading a Regression Table</a></li>
+<li><a href="regression.html">Week 7 — Writing Up a Regression</a></li>
+<li><a href="ttest.html">Week 8 — Handwriting T-Tests</a></li>
+<li><a href="ttest.html#which-test">Week 9 — Choosing the Right T-Test</a></li>
+<li><a href="survey.html">Week 10 — York Student Survey Design</a></li>
+<li><a href="survey.html#cleaning">Week 11 — York Student Survey Results</a></li>
+<li><a href="york-survey-regression.html">Week 11 — Survey Regression</a></li>
+<li><a href="memo.html">Week 12 — Sharing Our Findings</a></li>
+<li><a href="index.html#course-posts">Week 12 — LinkedIn Posts</a></li><li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav><script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navMenu.classList.toggle('active');
+      hamburger.setAttribute('aria-expanded', String(navMenu.classList.contains('active')));
+    });
+    const navLinks = navMenu.querySelectorAll('a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        hamburger.setAttribute('aria-expanded','false');
+      });
+    });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape' && navMenu.classList.contains('active')) { navMenu.classList.remove('active'); hamburger.classList.remove('active'); hamburger.setAttribute('aria-expanded','false'); hamburger.focus(); } });
+  </script>
 <main><header><small>YORK COLLEGE &nbsp; / &nbsp; CAMPUS MEMO</small>
 <h1>Work, sleep and mental health at York</h1>
 <p><b>To</b> &nbsp; York College Counseling Center<br><b>From</b> &nbsp; Verna Roberts, Public Health student<br><b>Date</b> &nbsp; December 16, 2026</p></header>
