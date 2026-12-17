@@ -291,8 +291,8 @@
 @media(max-width:600px){#skills .skills-list{grid-template-columns:1fr;}#skills .skill{font-size:1.5rem;}}
 #skills .skill{border:1.5px solid var(--orange);}
 </style>
-<style>#skills .skill{white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:clamp(1.2rem,2.3vw,1.65rem);line-height:1.25}#navMenu.active{max-height:80vh;overflow-y:auto}.contact-box a{overflow-wrap:anywhere}</style><style>.week-label{display:block;color:#9a400d;font:bold .9rem/1.6 system-ui;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.35rem}.more-work{margin-top:1.25rem}#homepage{scroll-margin-top:6rem}#navMenu a{white-space:normal}</style></head>
-<body>
+<style>#skills .skill{white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:clamp(1.2rem,2.3vw,1.65rem);line-height:1.25}#navMenu.active{max-height:80vh;overflow-y:auto}.contact-box a{overflow-wrap:anywhere}</style><style>.week-label{display:block;color:#9a400d;font:bold .9rem/1.6 system-ui;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.35rem}.more-work{margin-top:1.25rem}#homepage{scroll-margin-top:6rem}#navMenu a{white-space:normal}</style><style>#navMenu.active{overflow-y:auto;max-height:72vh}#navMenu li{flex-shrink:0}#portfolio{scroll-margin-top:6rem}</style></head>
+<body><div role="navigation" aria-label="PH 320 pages" style="display:flex;align-items:center;justify-content:center;gap:1rem;background:#fff5e8;padding:.6rem 1rem;font:600 .93rem/1.4 system-ui;text-align:center"><a style="color:#28533d" href="index.html">Home</a><a style="color:#8a390c" href="cross-sectional.html">What cross-sectional data can and cannot tell you</a></div>
   <nav>
     <div class="nav-container">
       <a href="index.html" class="nav-brand"><span class="brand-mark">VR</span> Verna Roberts</a>
@@ -304,13 +304,15 @@
         <li><a href="#homepage">Week 3 — Portfolio Homepage</a></li>
 <li><a href="cross-sectional.html">Week 4 — Cross-Sectional Study</a></li>
 <li><a href="https://github.com/V-success7/Verna">Week 5 — GitHub and Website Publishing</a></li>
-        <li><a href="regression.html">Smoking and mental distress</a></li>
-<li><a href="ttest.html">Handwriting t-tests</a></li>
-<li><a href="ttest.html#which-test">Which test would you use?</a></li>
-<li><a href="survey.html">York Student Survey Results</a></li>
-<li><a href="york-survey-regression.html">Survey regressions</a></li>
-<li><a href="memo.html">Campus Memo</a></li>
-<li><a href="#contact">Contact</a></li>
+        <li><a href="regression.html#output">Week 6 — Reading a Regression Table</a></li>
+<li><a href="regression.html">Week 7 — Writing Up a Regression</a></li>
+<li><a href="ttest.html">Week 8 — Handwriting T-Tests</a></li>
+<li><a href="ttest.html#which-test">Week 9 — Choosing the Right T-Test</a></li>
+<li><a href="survey.html">Week 10 — York Student Survey Design</a></li>
+<li><a href="survey.html#cleaning">Week 11 — York Student Survey Results</a></li>
+<li><a href="york-survey-regression.html">Week 11 — Survey Regression</a></li>
+<li><a href="memo.html">Week 12 — Sharing Our Findings</a></li>
+<li><a href="#course-posts">Week 12 — LinkedIn Posts</a></li><li><a href="#contact">Contact</a></li>
       </ul>
       <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
         <span></span>
@@ -325,7 +327,7 @@
       <div class="hero-text">
         <p class="eyebrow">Welcome to my portfolio</p>
         <h1>Hello, I’m <span>Verna Roberts.</span></h1>
-        <p class="hero-tagline">Public Health student inspired and dedicated to improving community health</p>
+        <p class="hero-tagline">Public Health student inspired and dedicated to improving community health</p><p style="font:500 1rem/1.5 system-ui;color:#563424;margin:1rem 0">PH 320: Why is frequent mental distress higher in Jamaica than in most of New York City - and how would we know that’s really true?</p>
         <div class="hero-actions"><a class="cta" href="#portfolio">Explore My Work</a><a class="cta secondary" href="#contact">Contact Me</a></div>
       </div>
       <div class="hero-photo">
@@ -360,29 +362,13 @@
       <div class="portfolio-grid">
 <div class="card"><h3><span class="week-label">Week 3</span>Portfolio Homepage</h3><p>Meet me, explore my public health interests and see the skills I’m developing.</p><a href="#homepage">View Homepage →</a></div>
 <div class="card"><h3><span class="week-label">Week 4</span>Cross-Sectional Study</h3><p>What can yearly surveys tell us about anxiety among young adults?</p><a href="cross-sectional.html">View Study →</a></div>
-<div class="card"><h3><span class="week-label">Week 5</span>GitHub and Website Publishing</h3><p>Explore the HTML, images and changes behind my live portfolio.</p><a href="https://github.com/V-success7/Verna">View GitHub Project →</a></div></div><div class="portfolio-grid more-work">
-        <div class="card">
-          <h3>Relationship between smoking and mental distress</h3>
-          <p>Regression analysis of smoking and distress relationship.</p>
-          <a href="regression.html">View Study →</a>
-        </div>
-        <div class="card">
-          <h3>Writing hand vs other hand</h3>
-          <p>One-sample, independent-samples, and paired-samples t-test results.</p>
-          <a href="ttest.html">View Results →</a>
-        </div>
-        <div class="card">
-          <h3>York Student Survey Results</h3>
-          <p>See how student sleep compares with the 7-hour benchmark and explore differences by work and exercise status.</p>
-          
-          <a href="survey.html">View Results →</a>
-          <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7536559774411296768/">Read my LinkedIn post on student sleep →</a></p></div>
-<div class="card"><h3>Campus Memo</h3><p>What 29 York students told us about work, sleep and mental health, and a question for the Counseling Center.</p><a href="memo.html">Read Campus Memo →</a></div>
-<div class="card"><h3>Survey Regression</h3><p>Explore ten relationships in the class survey and what the numbers mean.</p><a href="york-survey-regression.html">Explore regressions →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="card"><h3><span class="week-label">Week 5</span>GitHub and Website Publishing</h3><p>Explore the HTML, images and changes behind my live portfolio.</p><a href="https://github.com/V-success7/Verna">View GitHub Project →</a></div></div><div class="portfolio-grid more-work"><div class="card"><h3><span class="week-label">Week 6</span>Reading a Regression Table</h3><p>Find the correlation, slope and p-value in the smoking and mental distress table.</p><a href="regression.html#output">View Table →</a></div>
+<div class="card"><h3><span class="week-label">Week 7</span>Writing Up a Regression</h3><p>How are smoking and mental distress related across communities?</p><a href="regression.html">Read Analysis →</a></div>
+<div class="card"><h3><span class="week-label">Week 8</span>Handwriting T-Tests</h3><p>Compare writing counts using one-sample, independent and paired t-tests.</p><a href="ttest.html">View Results →</a></div>
+<div class="card"><h3><span class="week-label">Week 9</span>Choosing the Right T-Test</h3><p>Seven examples show how to choose a test from the study design.</p><a href="ttest.html#which-test">Explore Examples →</a></div>
+<div class="card"><h3><span class="week-label">Week 10</span>York Student Survey Design</h3><p>How a work-status question and a mental health rating shaped our choice of test.</p><a href="survey.html">View Survey Question →</a></div>
+<div class="card"><h3><span class="week-label">Week 11</span>York Student Survey Results</h3><p>See how we cleaned the responses and compared groups in our class survey.</p><a href="survey.html#cleaning">Cleaning and Results →</a><a href="york-survey-regression.html">Survey Regression →</a></div>
+<div class="card"><h3><span class="week-label">Week 12</span>Sharing Our Findings</h3><p>Read the campus memo for York’s Counseling Center and both PH 320 LinkedIn posts.</p><a href="memo.html">Read Campus Memo →</a><a href="#course-posts">Both LinkedIn Posts →</a></div></div></div></section>
 
   <section class="contact" id="contact">
     <div class="container">
@@ -390,7 +376,7 @@
       <div class="contact-box">
         <p><strong>Email:</strong> <a href="mailto:verna.roberts21@login.cuny.edu">verna.roberts21@login.cuny.edu</a></p>
         <p><strong>GitHub</strong> · <a href="https://github.com/V-success7">V-success7</a></p>
-<p><strong>PH 320 LinkedIn posts</strong><br><a href="https://www.linkedin.com/feed/update/urn:li:activity:7536559774411296768/">Work and sleep at York</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538990506878513152/">Writing with both hands</a></p>
+<p id="course-posts" style="scroll-margin-top:7rem"><strong>PH 320 LinkedIn posts</strong><br><a href="https://www.linkedin.com/feed/update/urn:li:activity:7536559774411296768/">Work and sleep at York</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538990506878513152/">Writing with both hands</a></p>
 <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/verna-roberts-348491455/">Verna Roberts</a></p>
       </div>
     </div>
